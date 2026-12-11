@@ -3,11 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Upgraded Investor</title>
-<meta name="claude:search" content="A website for The Upgraded Investor by Tavishi Wealth, a guide for Indian investors moving beyond mutual funds to SIF, PMS, AIF and GIFT City funds. Visitors see the minimums drawn to scale as a rising wine and gold chart, compare the products, take a six-question readiness check and use three calculators: when each step opens, the SIF minimum, and overseas remittance tax. White pages with deep wine bands, a high-contrast display serif and a newspaper sans, like a private bank's investor guide.">
-<meta name="description" content="Move beyond mutual funds, guided at every step. SIF, PMS, AIF and GIFT City funds explained in plain words, with a Readiness Check and three calculators. By Tavishi Wealth.">
+<title>SIF, PMS, AIF and GIFT City funds | The Upgraded Investor</title>
+<meta name="description" content="Go beyond mutual funds, with guidance at every step. SIF, PMS, AIF and GIFT City funds explained in plain words, with a Readiness Check and three calculators. By Tavishi Wealth.">
 <meta name="theme-color" content="#3f0a13">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%233f0a13'/%3E%3Cpath d='M10 50h11v-3h11v-6h11v-14h11v-15' fill='none' stroke='%23c8a24b' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://www.upgradedinvestor.in/">
+<link rel="icon" href="/upload-fa2f5872c53785b4.ico" sizes="48x48">
+<link rel="icon" href="/upload-18823cc3505b35c5.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/upload-819d3b0c46774d6f.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Upgraded Investor">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://www.upgradedinvestor.in/">
+<meta property="og:title" content="SIF, PMS, AIF and GIFT City funds | The Upgraded Investor">
+<meta property="og:description" content="Go beyond mutual funds, with guidance at every step. SIF, PMS, AIF and GIFT City funds explained in plain words, by Tavishi Wealth.">
+<meta property="og:image" content="https://www.upgradedinvestor.in/upload-7edc6c3fc181a8ad.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Upgraded Investor by Tavishi Wealth. Go beyond mutual funds, with guidance at every step. SIF from ₹10 lakh, PMS from ₹50 lakh, AIF from ₹1 crore, GIFT City from about $500.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SIF, PMS, AIF and GIFT City funds | The Upgraded Investor">
+<meta name="twitter:description" content="Go beyond mutual funds, with guidance at every step. SIF, PMS, AIF and GIFT City funds explained in plain words, by Tavishi Wealth.">
+<meta name="twitter:image" content="https://www.upgradedinvestor.in/upload-7edc6c3fc181a8ad.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,400;0,500;0,600;1,400&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -76,7 +92,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .nav a:hover{color:var(--gold)}
 .nav .btn{margin-left:12px;min-height:44px;padding:10px 18px;font-size:15px}
 .nav .btn:hover{color:var(--wine)}
-@media(max-width:1079px){
+@media(max-width:1199px){
 .topin{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:12px}
 .wm{font-size:clamp(15px,5vw,23px)}
 .menu{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1.5px solid rgba(200,162,75,.6);border-radius:2px;background:none;color:var(--cr);font:600 16px/1 var(--sans);cursor:pointer}
@@ -101,18 +117,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .ascent .as{font:400 15px var(--sans);fill:var(--muted)}
 .ascent .gl{font:500 13px var(--sans);letter-spacing:.04em;fill:#eadfd2}
 .ascent .gf{font-family:var(--display);font-weight:500;letter-spacing:-.01em;fill:#c8a24b}
-.ascent .gm{font:500 15px var(--sans);fill:#8a6a1f}
+.ascent .gn{font:500 13px var(--sans);letter-spacing:.04em;fill:var(--muted)}
+.ascent .gd{fill:#8a661c}
 @keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
 .hcap{padding:16px var(--pad) clamp(28px,3vw,40px);border-bottom:1px solid var(--line)}
 .hcap>*{max-width:1200px;margin-inline:auto}
 .hcap .note{margin-bottom:0}
-.alegend{list-style:none;padding:0;margin-top:0;margin-bottom:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 8px}
-.alegend li{display:flex;flex-direction:column;gap:3px}
+.alegend{list-style:none;padding:0;margin-top:0;margin-bottom:14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:auto auto auto;gap:3px 8px}
+.alegend li{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:3px;align-content:start}
 .alegend b{font-size:14px;font-weight:600;color:var(--muted);line-height:1.2}
-.alegend .fn{font-size:clamp(15px,5vw,20px)}
+.alegend .fn{font-size:clamp(15px,4.3vw,18px);line-height:1.15;white-space:nowrap}
 .alegend span:not(.fn){font-size:13px;color:var(--muted);line-height:1.3}
-.alegend .gc{margin-top:4px;padding-top:5px;border-top:1px solid var(--gold);font-size:12px;color:var(--muted);line-height:1.3}
-.alegend .gc b{display:block;font:500 clamp(14px,4vw,17px)/1.1 var(--display);color:var(--goldink);letter-spacing:-.01em;white-space:nowrap}
+.alegend .gc{margin-top:2px;padding-top:5px;border-top:1px solid var(--gold);font-size:12px;color:var(--muted);line-height:1.3}
+.alegend .gc b{display:block;font:500 clamp(13px,3.6vw,16px)/1.15 var(--display);color:var(--goldink);letter-spacing:-.01em;white-space:nowrap}
 @media(min-width:640px){.alegend{display:none}}
 @media(min-width:1000px){
 .htext{position:relative;z-index:1;padding:clamp(56px,6vw,96px) var(--pad) clamp(250px,21vw,300px)}
@@ -316,6 +333,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
     <nav class="nav" id="site-nav" aria-label="Sections">
       <a href="#path">The path</a>
       <a href="#sif">SIF</a>
+      <a href="#pms-aif">PMS and AIF</a>
       <a href="#gift-city">GIFT City</a>
       <a href="#tools">Calculators</a>
       <a href="#contact">Contact</a>
@@ -328,7 +346,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 <section class="hero" id="home">
   <div class="stage">
     <div class="htext"><div class="in">
-      <h1>Move beyond mutual funds, guided at every step.</h1>
+      <h1>Go beyond mutual funds, with guidance at every step.</h1>
       <p class="lede">SIF, PMS, AIF and GIFT City funds, explained in plain words. One person from Tavishi takes you from “Am I eligible?” to “Units allotted”.</p>
       <div class="cta">
         <a class="btn pri" href="#readiness">Take the Readiness Check</a>
@@ -345,21 +363,21 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
       <li><b>PMS</b><span class="fn">₹50 lakh</span><span class="gc">GIFT City<b>$75,000</b></span></li>
       <li><b>AIF</b><span class="fn">₹1 crore</span><span class="gc">GIFT City<b>$150,000</b></span></li>
     </ol>
-    <p class="note">Each step’s height shows its minimum investment. The gold figures are the GIFT City version of each step, in US dollars: retail funds from about $500, PMS from $75,000, and restricted schemes, GIFT City’s AIF-style funds, from $150,000. SIF has no GIFT City version. Accredited investors are exempt from the SIF, PMS and AIF minimums. Checked 11 Dec 2026.</p>
+    <p class="note">Each step’s height shows its minimum investment. Gold figures are the GIFT City version, in US dollars; SIF has none. Accredited investors are exempt from the SIF, PMS and AIF minimums. Checked 11 Dec 2026.</p>
   </div>
 </section>
 
 <section class="band cream" id="who">
   <div class="wrap">
     <div class="whead">
-      <h2>Are you an Upgraded Investor?</h2>
-      <p class="lede">You probably are if you have built a base in FDs and mutual funds and want more choice, want newer products explained plainly with the risks included, and would rather have one trusted person than ten apps.</p>
+      <h2>Is it time to upgrade your investments?</h2>
+      <p class="lede">It may be, if you have built a base in FDs and mutual funds and now want more choice, newer products explained plainly with their risks, and one trusted person instead of ten apps.</p>
     </div>
     <div class="profiles">
-      <article><p class="fn">₹10–50 lakh</p><h3>Residents moving beyond FDs and mutual funds</h3><p>Usually with this much to invest. The first step is often a SIF.</p></article>
+      <article><p class="fn">₹10–50 lakh</p><h3>Residents moving beyond FDs and mutual funds</h3><p>Usually investing ₹10–50 lakh; the first step is often a SIF.</p></article>
       <article><p class="fn">₹50 lakh+</p><h3>Business owners and families</h3><p>PMS and AIF, investing as individuals, HUFs, companies or trusts.</p></article>
       <article><p class="fn">$500+</p><h3>NRIs and OCIs</h3><p>GIFT City funds in US dollars that invest in India, from about $500. KYC and remittance handled step by step.</p></article>
-      <article><p class="fn">$250,000</p><h3>Residents investing abroad</h3><p>The yearly LRS limit. GIFT City funds that invest overseas, with TCS planned before you send.</p></article>
+      <article><p class="fn">Up to $250,000</p><h3>Residents investing abroad</h3><p>The yearly LRS limit. GIFT City funds that invest overseas, with TCS planned before you send.</p></article>
     </div>
   </div>
 </section>
@@ -378,11 +396,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
           <tr><td>SIF</td><td><span class="tn">₹10 lakh</span><span class="tq">Per PAN, across one fund house’s SIF strategies</span></td><td>Units of a strategy that can take limited short positions</td><td>Set by each strategy; some daily, some with a notice period</td><td>SEBI</td></tr>
           <tr><td>PMS</td><td><span class="tn">₹50 lakh</span></td><td>Securities, usually shares, in your own demat account, managed for you</td><td>When you choose; exit charges as per your agreement</td><td>SEBI</td></tr>
           <tr><td>AIF</td><td><span class="tn">₹1 crore</span></td><td>Units of a pooled fund</td><td>Category I and II funds usually lock money in for years; Category III varies</td><td>SEBI</td></tr>
-          <tr><td>GIFT City funds</td><td><span class="tn">About $500</span><span class="tq">For retail schemes, in US dollars</span></td><td>Units of a fund in India’s international financial centre</td><td>Set by each scheme</td><td>IFSCA</td></tr>
+          <tr><td>GIFT City funds</td><td><span class="tn">About $500</span><span class="tq">For retail schemes, in US dollars. PMS from $75,000; AIF-style restricted schemes from $150,000</span></td><td>Units of a fund in India’s international financial centre</td><td>Set by each scheme</td><td>IFSCA</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note pnote">Accredited investors are exempt from the SIF, PMS and AIF minimums. Tax treatment differs by product; we explain it for your situation. Minimums checked 8 Dec 2026.</p>
+    <p class="note pnote">Accredited investors are exempt from the SIF, PMS and AIF minimums. Tax treatment differs by product; we explain it for your situation. Minimums checked 11 Dec 2026.</p>
   </div>
 </section>
 
@@ -421,7 +439,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
           <li>A SEBI-registered portfolio manager runs a portfolio, usually of shares, held in your own demat account.</li>
           <li>You can see every holding and every trade.</li>
           <li>Fees can be fixed, linked to performance, or both. We show them to you before you sign.</li>
-          <li>New SEBI rules for portfolio managers take effect on 1 April 2027 and keep the ₹50 lakh minimum.</li>
+          <li>New SEBI rules for portfolio managers take effect on 1 April 2027. They keep the ₹50 lakh minimum and add a ₹25 lakh route that invests only in mutual fund units.</li>
         </ul>
       </article>
       <article class="prod">
@@ -431,7 +449,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
           <li>Pooled funds for strategies such as private equity, private credit and long-short equity.</li>
           <li>Category I and II funds usually run for several years, and your money stays in until they return it.</li>
           <li>Returns and timing depend on the manager and the market. Nothing is guaranteed.</li>
-          <li>We go through the placement memorandum with you before you commit.</li>
+          <li>We go through the private placement memorandum with you before you commit.</li>
         </ul>
       </article>
     </div>
@@ -450,10 +468,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
         <ol class="line" aria-label="How the money moves">
           <li><b>You, abroad</b><span>Invest in US dollars</span></li>
           <li class="hub"><b>GIFT City fund</b><span>Regulated by IFSCA</span></li>
-          <li><b>Indian companies</b><span>Inbound funds</span></li>
+          <li><b>Indian markets</b><span>Inbound funds</span></li>
         </ol>
         <ul class="rows">
-          <li>Inbound funds invest in Indian companies, in US dollars.</li>
+          <li>Inbound funds invest in Indian markets, in US dollars.</li>
           <li>We walk you through KYC, FATCA and the documents each fund asks for.</li>
           <li>We explain how money comes back to you, and flag tax in both countries for your tax adviser.</li>
         </ul>
@@ -690,12 +708,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
       <a href="https://www.tavishiwealth.com/#disclosures" target="_blank" rel="noopener">Disclosures and disclaimers</a>
       <a href="https://www.tavishiwealth.com/#commission-disclosure" target="_blank" rel="noopener">Commission disclosure</a>
       <a href="https://www.tavishiwealth.com/#privacy" target="_blank" rel="noopener">Privacy policy</a>
+      <a href="https://www.tavishiwealth.com/#terms" target="_blank" rel="noopener">Terms of use</a>
       <a href="https://www.tavishiwealth.com/#grievance" target="_blank" rel="noopener">Grievance redressal</a>
     </nav>
     <p>Mutual fund and SIF distribution services are offered by Aman Doomra, Director, Tavishi Wealth Private Limited, AMFI Registered Mutual Fund Distributor (ARN-307536) and SIF Distributor (SIFD). ARN holder: Aman Doomra. Date of initial registration: 27 August 2024. Valid till: 26 August 2027. NISM Series-XIII certified (SIF distribution).</p>
     <p>Tavishi Wealth Private Limited, APMI Registered PMS Distributor (APRN10970). Portfolio Management Services are provided by SEBI-registered portfolio managers; Tavishi Wealth distributes their services and does not manage portfolios. Alternative Investment Funds are placed privately, and nothing on this site is an offer of any AIF or PMS strategy. GIFT City (IFSC) products are offered on a distribution-only basis.</p>
     <p>Mutual fund investments are subject to market risks, read all scheme related documents carefully. SIF investments are subject to market risks and are meant for investors meeting the regulatory minimum. PMS and AIF investments are subject to market risks; read the disclosure document or private placement memorandum, and the agreement, carefully before investing. GIFT City funds invest in US dollars, so returns in rupees also depend on exchange rates. Past performance does not indicate future returns.</p>
-    <p>Tavishi Wealth acts as a distributor and may earn commission from product providers. It does not provide investment advice. The Readiness Check and calculators run in your browser; nothing is stored or sent unless you choose to message us. Figures and rules checked 8 December 2026.</p>
+    <p>Tavishi Wealth acts as a distributor and may earn commission from product providers. It does not provide investment advice. The Readiness Check and calculators run in your browser; nothing is stored or sent unless you choose to message us. Figures and rules checked 11 December 2026.</p>
     <p class="fbot">© 2026 Tavishi Wealth Private Limited. CIN U66190CH2026PTC047262. GSTIN 04AANCT7485J1ZO. Fourth Floor, <span class="nw">SCO 54-55-56</span>, <span class="nw">Sector 17-A</span>, Chandigarh.</p>
   </div>
 </footer>
@@ -738,8 +757,8 @@ const drawAsc=()=>{
     g+='<rect x="'+x+'" y="'+(y-1.5)+'" width="'+Math.max(0,w+.5)+'" height="3" fill="#c8a24b"/>';
     if(wide){const lx=i?x+18:off,fy=y-18;
       g+=s.f?'<text class="an" x="'+lx+'" y="'+(fy-fs-6)+'">'+s.n+'</text><text class="af" x="'+lx+'" y="'+fy+'" style="font-size:'+fs+'px">'+s.f+'</text>'
-            :'<text class="an" x="'+lx+'" y="'+(fy-46)+'">'+s.n+'</text><text class="as" x="'+lx+'" y="'+(fy-24)+'">'+s.s+'</text><text class="gm" x="'+lx+'" y="'+fy+'">GIFT City from about '+s.g+'</text>';
-      if(i&&s.g){const gs=Math.round(fs*.62);g+='<text class="gl" x="'+(x+26)+'" y="'+(y+30)+'">GIFT CITY</text><text class="gf" x="'+(x+26)+'" y="'+(y+34+gs)+'" style="font-size:'+gs+'px">'+s.g+'</text>'}}
+            :'<text class="an" x="'+lx+'" y="'+(fy-Math.round(fs*.62)-48)+'">'+s.n+'</text><text class="as" x="'+lx+'" y="'+(fy-Math.round(fs*.62)-26)+'">'+s.s+'</text><text class="gn" x="'+lx+'" y="'+(fy-Math.round(fs*.62)-4)+'">GIFT City</text><text class="gf gd" x="'+lx+'" y="'+fy+'" style="font-size:'+Math.round(fs*.62)+'px">about '+s.g+'</text>';
+      if(i&&s.g){const gs=Math.round(fs*.62);g+='<text class="gl" x="'+(x+26)+'" y="'+(y+30)+'">GIFT City</text><text class="gf" x="'+(x+26)+'" y="'+(y+34+gs)+'" style="font-size:'+gs+'px">'+s.g+'</text>'}}
   });
   g+='<rect x="0" y="'+(base+8)+'" width="'+W+'" height="5" fill="#c8a24b" opacity=".6"/>';
   asc.innerHTML='<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" aria-hidden="true">'+g+'</svg>';
@@ -821,7 +840,7 @@ const TH=[['SIF',1e6,'₹10 lakh'],['PMS',5e6,'₹50 lakh'],['AIF',1e7,'₹1 cro
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const today=new Date();
 const at=m=>{const d=new Date(today.getFullYear(),today.getMonth()+m,1);return MON[d.getMonth()]+' '+d.getFullYear()};
-const dur=m=>{const y=Math.floor(m/12),k=m%12;if(!y)return k+(k===1?' month':' months');return y+(y===1?' yr':' yrs')+(k?' '+k+(k===1?' mo':' mos'):'')};
+const dur=m=>{const y=Math.floor(m/12),k=m%12;if(!y)return k+(k===1?' month':' months');return y+(y===1?' year':' years')+(k?' '+k+(k===1?' month':' months'):'')};
 const sim=(inv,sip,up,ret)=>{
   const rm=Math.pow(1+ret/100,1/12)-1,pts=[{v:inv,c:inv}],cross=TH.map(t=>inv>=t[1]?0:null);
   let v=inv,c=inv;
@@ -845,7 +864,7 @@ const drawTime=()=>{
   let g='<defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6e1423" stop-opacity=".22"/><stop offset="1" stop-color="#6e1423" stop-opacity=".03"/></linearGradient></defs>';
   g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y0+'" y2="'+y0+'" stroke="#cdbfa6"/>';
   const yrs=end/12,st=yrs<=6?1:yrs<=12?2:5;
-  for(let k=0;k*12<=end;k+=st){const x=X(k*12),a=k===0?'start':x>W-28?'end':'middle';g+='<line x1="'+x+'" x2="'+x+'" y1="'+y0+'" y2="'+(y0+5)+'" stroke="#cdbfa6"/><text x="'+x+'" y="'+(H-6)+'" text-anchor="'+a+'">'+(k===0?'Now':k+(k===1?' yr':' yrs'))+'</text>'}
+  for(let k=0;k*12<=end;k+=st){const x=X(k*12),a=k===0?'start':x>W-28?'end':'middle';g+='<line x1="'+x+'" x2="'+x+'" y1="'+y0+'" y2="'+(y0+5)+'" stroke="#cdbfa6"/><text x="'+x+'" y="'+(H-6)+'" text-anchor="'+a+'">'+(k===0?'Now':k+(k===1?' year':' years'))+'</text>'}
   g+='<path d="'+ln+'L'+X(end)+' '+y0+'L'+X(0)+' '+y0+'Z" fill="url(#tg)"/><path d="'+cl+'" fill="none" stroke="#8a661c" stroke-width="1.5" stroke-dasharray="4 4"/><path d="'+ln+'" fill="none" stroke="#6e1423" stroke-width="2.5" stroke-linejoin="round"/>';
   TH.forEach(([k,v,l],i)=>{const y=Y(v),m=cross[i];
     g+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y+'" y2="'+y+'" stroke="#3f0a13" stroke-opacity=".4" stroke-dasharray="2 4"/><text class="tl" x="'+(L+2)+'" y="'+(y-8)+'">'+k+' '+l+'</text>';
@@ -861,10 +880,10 @@ const timeR=()=>{
   let head,big,sub;
   if(n<0){head='Every step is open to you';big='Open now';sub='Your investments already meet the SIF, PMS and AIF minimums.';tbText.time='All steps open now'}
   else{const [k,,l]=TH[n],m=cr[n];head='Your next step: '+k;
-    if(m===null){big='30+ yrs';sub='At these figures, your investments would not reach '+l+', the '+k+' minimum, within 30 years.';tbText.time=k+': over 30 years'}
+    if(m===null){big='30+ years';sub='At these figures, your investments would not reach '+l+', the '+k+' minimum, within 30 years.';tbText.time=k+': over 30 years'}
     else{big=dur(m);sub='until your investments could reach '+l+', the '+k+' minimum, around '+at(m)+'. About '+words(SIM.pts[m].c)+' of that would be money you put in.';tbText.time=k+' in '+dur(m)}}
   $('time-head').textContent=head;$('time-big').textContent=big;$('time-sub').textContent=sub;
-  $('time-kv').innerHTML=TH.map(([k,,l],i)=>{const m=cr[i];return '<div><dt>'+k+'</dt><dd>'+(m===0?'Open now':m===null?'30+ yrs':at(m))+'<small>'+l+(m>0?', in '+dur(m):'')+'</small></dd></div>'}).join('');
+  $('time-kv').innerHTML=TH.map(([k,,l],i)=>{const m=cr[i];return '<div><dt>'+k+'</dt><dd>'+(m===0?'Open now':m===null?'30+ years':at(m))+'<small>'+l+(m>0?', in '+dur(m):'')+'</small></dd></div>'}).join('');
   drawTime();syncTB();
 };
 
