@@ -99,6 +99,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .ascent .an{font:600 15px var(--sans);fill:var(--muted)}
 .ascent .af{font-family:var(--display);font-weight:500;letter-spacing:-.02em;fill:var(--wine)}
 .ascent .as{font:400 15px var(--sans);fill:var(--muted)}
+.ascent .gl{font:500 13px var(--sans);letter-spacing:.04em;fill:#eadfd2}
+.ascent .gf{font-family:var(--display);font-weight:500;letter-spacing:-.01em;fill:#c8a24b}
+.ascent .gm{font:500 15px var(--sans);fill:#8a6a1f}
 @keyframes rise{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
 .hcap{padding:16px var(--pad) clamp(28px,3vw,40px);border-bottom:1px solid var(--line)}
 .hcap>*{max-width:1200px;margin-inline:auto}
@@ -108,6 +111,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .alegend b{font-size:14px;font-weight:600;color:var(--muted);line-height:1.2}
 .alegend .fn{font-size:clamp(15px,5vw,20px)}
 .alegend span:not(.fn){font-size:13px;color:var(--muted);line-height:1.3}
+.alegend .gc{margin-top:4px;padding-top:5px;border-top:1px solid var(--gold);font-size:12px;color:var(--muted);line-height:1.3}
+.alegend .gc b{display:block;font:500 clamp(14px,4vw,17px)/1.1 var(--display);color:var(--wine);letter-spacing:-.01em;white-space:nowrap}
 @media(min-width:640px){.alegend{display:none}}
 @media(min-width:1000px){
 .htext{position:relative;z-index:1;padding:clamp(56px,6vw,96px) var(--pad) clamp(250px,21vw,300px)}
@@ -331,16 +336,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
       </div>
       <p class="note">The Upgrade Call is free. Our registrations are at the foot of this page.</p>
     </div></div>
-    <figure class="ascent" role="img" aria-label="The Upgrade Path drawn to scale: mutual funds at the base, then SIF from 10 lakh rupees, PMS from 50 lakh and AIF from 1 crore, with GIFT City funds alongside every step from about 500 US dollars."><div class="fig" id="ascent"></div></figure>
+    <figure class="ascent" role="img" aria-label="The Upgrade Path drawn to scale: mutual funds at the base, then SIF from 10 lakh rupees, PMS from 50 lakh and AIF from 1 crore, with GIFT City options in US dollars beside them: retail funds from about 500 dollars, PMS from 75,000 dollars and AIF-style restricted schemes from 150,000 dollars."><div class="fig" id="ascent"></div></figure>
   </div>
   <div class="hcap">
     <ol class="alegend" aria-hidden="true">
-      <li><b>Mutual funds</b><span>Where most start</span></li>
+      <li><b>Mutual funds</b><span>Where most start</span><span class="gc">GIFT City<b>about $500</b></span></li>
       <li><b>SIF</b><span class="fn">₹10 lakh</span></li>
-      <li><b>PMS</b><span class="fn">₹50 lakh</span></li>
-      <li><b>AIF</b><span class="fn">₹1 crore</span></li>
+      <li><b>PMS</b><span class="fn">₹50 lakh</span><span class="gc">GIFT City<b>$75,000</b></span></li>
+      <li><b>AIF</b><span class="fn">₹1 crore</span><span class="gc">GIFT City<b>$150,000</b></span></li>
     </ol>
-    <p class="note">Each step’s height shows its minimum investment. GIFT City funds, the gold line, run alongside every step in US dollars, from about $500. Accredited investors are exempt from the SIF, PMS and AIF minimums. Checked 8 Dec 2026.</p>
+    <p class="note">Each step’s height shows its minimum investment. The gold figures are the GIFT City version of each step, in US dollars: retail funds from about $500, PMS from $75,000, and restricted schemes, GIFT City’s AIF-style funds, from $150,000. SIF has no GIFT City version. Accredited investors are exempt from the SIF, PMS and AIF minimums. Checked 11 Dec 2026.</p>
   </div>
 </section>
 
@@ -719,7 +724,7 @@ for(const c of document.querySelectorAll('.stack td')){let i=0,p=c;while(p=p.pre
 
 /* Hero: the Upgrade Path to scale */
 const asc=$('ascent'),htext=document.querySelector('.htext');
-const STEPS=[{n:'Mutual funds',s:'Where most start',v:0},{n:'SIF',f:'₹10 lakh',v:10},{n:'PMS',f:'₹50 lakh',v:50},{n:'AIF',f:'₹1 crore',v:100}];
+const STEPS=[{n:'Mutual funds',s:'Where most start',g:'$500',v:0},{n:'SIF',f:'₹10 lakh',v:10},{n:'PMS',f:'₹50 lakh',g:'$75,000',v:50},{n:'AIF',f:'₹1 crore',g:'$150,000',v:100}];
 const drawAsc=()=>{
   const W=asc.clientWidth,H=asc.clientHeight;if(W<200||H<120)return;
   const wide=W>=640,pad=parseFloat(getComputedStyle(htext).paddingLeft)||16,cw=Math.min(1200,W-2*pad),off=(W-cw)/2;
@@ -733,7 +738,8 @@ const drawAsc=()=>{
     g+='<rect x="'+x+'" y="'+(y-1.5)+'" width="'+Math.max(0,w+.5)+'" height="3" fill="#c8a24b"/>';
     if(wide){const lx=i?x+18:off,fy=y-18;
       g+=s.f?'<text class="an" x="'+lx+'" y="'+(fy-fs-6)+'">'+s.n+'</text><text class="af" x="'+lx+'" y="'+fy+'" style="font-size:'+fs+'px">'+s.f+'</text>'
-            :'<text class="an" x="'+lx+'" y="'+(fy-22)+'">'+s.n+'</text><text class="as" x="'+lx+'" y="'+fy+'">'+s.s+'</text>'}
+            :'<text class="an" x="'+lx+'" y="'+(fy-46)+'">'+s.n+'</text><text class="as" x="'+lx+'" y="'+(fy-24)+'">'+s.s+'</text><text class="gm" x="'+lx+'" y="'+fy+'">GIFT City from about '+s.g+'</text>';
+      if(i&&s.g){const gs=Math.round(fs*.62);g+='<text class="gl" x="'+(x+26)+'" y="'+(y+30)+'">GIFT CITY</text><text class="gf" x="'+(x+26)+'" y="'+(y+34+gs)+'" style="font-size:'+gs+'px">'+s.g+'</text>'}}
   });
   g+='<rect x="0" y="'+(base+8)+'" width="'+W+'" height="5" fill="#c8a24b" opacity=".6"/>';
   asc.innerHTML='<svg width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'" aria-hidden="true">'+g+'</svg>';
