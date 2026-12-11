@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SIF, PMS, AIF and GIFT City funds | The Upgraded Investor</title>
-<meta name="description" content="Go beyond mutual funds, with guidance at every step. SIF, PMS, AIF and GIFT City funds explained in plain words, with a Readiness Check and three calculators. By Tavishi Wealth.">
+<meta name="description" content="Go beyond mutual funds, with guidance at every step. SIF, PMS, AIF and GIFT City funds explained in plain words, with a Readiness Check, three calculators and an accredited investor check. By Tavishi Wealth.">
 <meta name="theme-color" content="#3f0a13">
 <link rel="canonical" href="https://www.upgradedinvestor.in/">
 <link rel="icon" href="/upload-fa2f5872c53785b4.ico" sizes="48x48">
@@ -201,7 +201,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .mbar .btn{min-height:42px;padding:8px 16px;font-size:15px;flex:none}
 @media(min-width:900px){.mbar{display:none!important}}
 
-.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:14px;border-bottom:1px solid rgba(200,162,75,.35)}
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;border-bottom:1px solid rgba(200,162,75,.35)}
 .tabs button{display:flex;align-items:flex-end;appearance:none;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-1px;padding:12px 0 14px;text-align:left;font:600 16px/1.3 var(--sans);color:var(--crm);cursor:pointer}
 .tabs button:hover{color:var(--cr)}
 .tabs button[aria-selected=true]{color:var(--cr);border-bottom-color:var(--gold)}
@@ -268,6 +268,15 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .mark[data-side=r] span{transform:translateX(calc(-100% + 2px))}
 .mark.mute{opacity:.35}
 .facts{margin-top:22px;font-size:16px}
+.res.lite{margin:22px 0 0}
+.res.lite li{grid-template-columns:76px minmax(0,1fr);border-top-color:var(--line)}
+.res.lite .tag{justify-self:start}
+.res.lite b{font-size:19px;color:var(--wine)}
+.res.lite small{color:var(--muted)}
+.res.lite .tag.no{border-color:rgba(63,10,19,.3);color:var(--muted)}
+.ctls .who{border:0;margin:0 0 24px;padding:0}
+.ctls .who legend{font:600 15px/1.35 var(--sans);color:var(--ink);margin-bottom:10px;padding:0}
+.val.wide input{width:14ch}
 .meter{height:8px;border-radius:4px;background:#efe6d6;overflow:hidden;margin-top:18px}
 .meter i{display:block;height:100%;width:0;background:var(--wine);transition:width .25s}
 .lrsm .note{margin:8px 0 0}
@@ -533,7 +542,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
           <label><input type="radio" name="acc" value="y"><span>Yes</span></label>
           <label><input type="radio" name="acc" value="n" checked><span>No</span></label>
           <label><input type="radio" name="acc" value="u"><span>Not sure</span></label>
-        </div></fieldset>
+        </div><p class="hint">Not sure? Try the <a href="#tools" data-tab="t-ai">accredited investor check</a>.</p></fieldset>
       </form>
       <aside class="rcr deep" id="rc-result" aria-live="polite">
         <h3 id="rc-head">Open to you now</h3>
@@ -555,12 +564,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
   <div class="wrap">
     <div class="whead">
       <h2>Plan your next step</h2>
-      <p class="lede">Three calculators for questions investors often ask. Example figures are filled in; change them to see your own.</p>
+      <p class="lede">Three calculators and an accredited investor check, for questions investors often ask. Example figures are filled in; change them to see your own.</p>
     </div>
     <div class="tabs" role="tablist" aria-label="Calculators">
       <button type="button" role="tab" id="t-time" aria-controls="p-time" aria-selected="true">When steps open</button>
       <button type="button" role="tab" id="t-sif" aria-controls="p-sif" aria-selected="false" tabindex="-1">SIF minimum</button>
       <button type="button" role="tab" id="t-lrs" aria-controls="p-lrs" aria-selected="false" tabindex="-1">LRS and TCS</button>
+      <button type="button" role="tab" id="t-ai" aria-controls="p-ai" aria-selected="false" tabindex="-1">Accredited investor</button>
     </div>
 
     <div class="tool" id="p-time" role="tabpanel" aria-labelledby="t-time">
@@ -618,6 +628,29 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
         <div class="ctl"><div class="ctl-top"><label for="lr-rate">Rupees per US dollar</label><span class="val rate"><i>₹</i><input id="lr-rate" inputmode="decimal" autocomplete="off" value="90.00"></span></div><p class="hint">Example rate. Enter today’s rate from your bank.</p></div>
       </div>
     </div>
+
+    <div class="tool" id="p-ai" role="tabpanel" aria-labelledby="t-ai" hidden>
+      <div class="out" id="ai-out" data-io="ai:o">
+        <p class="rhead">Accredited investor check</p>
+        <p class="big" id="ai-big">&nbsp;</p>
+        <p class="rsub" id="ai-sub"></p>
+        <ul class="res lite" id="ai-list"></ul>
+        <div class="cta" style="margin-top:20px"><a class="btn pri" id="ai-wa" href="https://wa.me/919056679357" target="_blank" rel="noopener">Ask us about accreditation</a></div>
+        <p class="disc">A guide to SEBI’s tests, not a certificate. Residents count as accredited investors once a recognised accreditation agency certifies them, or the AIF, SIF or portfolio manager they invest with records it; either lasts three years. Based on SEBI’s rules as revised on 5 November 2026.</p>
+      </div>
+      <div class="ctls" data-io="ai:c">
+        <fieldset class="ctl who"><legend>Who is investing?</legend><div class="chips">
+          <label><input type="radio" name="aiw" value="ind" checked><span>Individual, HUF or family trust</span></label>
+          <label><input type="radio" name="aiw" value="ent"><span>Company, LLP or other trust</span></label>
+          <label><input type="radio" name="aiw" value="nri"><span>Resident outside India</span></label>
+        </div></fieldset>
+        <div class="ctl" id="ai-c-inc"><div class="ctl-top"><label for="ai-inc">Annual income</label><span class="val"><i>₹</i><input id="ai-inc" inputmode="numeric" autocomplete="off"></span></div><input type="range" id="ai-inc-r" aria-label="Annual income, slider"><div class="scale"><span>₹0</span><span>₹10 crore</span></div></div>
+        <div class="ctl" id="ai-c-nw"><div class="ctl-top"><label for="ai-nw">Net worth</label><span class="val wide"><i>₹</i><input id="ai-nw" inputmode="numeric" autocomplete="off"></span></div><input type="range" id="ai-nw-r" aria-label="Net worth, slider"><div class="scale"><span>₹0</span><span>₹100 crore</span></div></div>
+        <div class="ctl" id="ai-c-fa"><div class="ctl-top"><label for="ai-fa">Of which, financial assets</label><span class="val wide"><i>₹</i><input id="ai-fa" inputmode="numeric" autocomplete="off"></span></div><input type="range" id="ai-fa-r" aria-label="Financial assets, slider"><div class="scale"><span>₹0</span><span>₹100 crore</span></div></div>
+        <div class="ctl" id="ai-c-ex"><div class="ctl-top"><label for="ai-ex">Held in the securities market</label><span class="val wide"><i>₹</i><input id="ai-ex" inputmode="numeric" autocomplete="off"></span></div><input type="range" id="ai-ex-r" aria-label="Securities market holdings, slider"><div class="scale"><span>₹0</span><span>₹100 crore</span></div></div>
+        <p class="hint" id="ai-hint"></p>
+      </div>
+    </div>
   </div>
   <div class="mbar deep" id="toolbar" hidden><span id="tb-text"></span><a class="btn pri" id="tb-go" href="#time-out">See result</a></div>
 </section>
@@ -668,7 +701,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
         <details><summary>Do you charge for the Upgrade Call?</summary><p>No. We are a distributor. We earn commission from the fund houses and portfolio managers whose products you invest in, and we tell you how before you invest.</p></details>
         <details><summary>Do you give investment advice?</summary><p>We are a distributor, not a SEBI-registered investment adviser. We explain products and check that they suit you as part of distribution. We do not charge for advice or prepare financial plans.</p></details>
         <details><summary>Can NRIs invest with you?</summary><p>Yes. NRIs and OCIs can invest in GIFT City funds in US dollars, and in many Indian products under each product’s rules. We check your case on the call.</p></details>
-        <details><summary>What is an accredited investor?</summary><p>An investor certified by an accreditation agency on the basis of income or net worth. Accredited investors are exempt from the SIF, PMS and AIF minimums.</p></details>
+        <details><summary>What is an accredited investor?</summary><p>An investor who meets SEBI’s income, net worth or securities holdings tests, confirmed by a recognised accreditation agency or by the AIF, SIF or portfolio manager. People resident outside India are treated as accredited. Accredited investors are exempt from the SIF, PMS and AIF minimums. Try the <a href="#tools" data-tab="t-ai">accredited investor check</a> to see where you stand.</p></details>
       </div>
     </div>
   </div>
@@ -713,7 +746,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
     <p>Mutual fund and SIF distribution services are offered by Aman Doomra, Director, Tavishi Wealth Private Limited, AMFI Registered Mutual Fund Distributor (ARN-307536) and SIF Distributor (SIFD). ARN holder: Aman Doomra. Date of initial registration: 27 August 2024. Valid till: 26 August 2027. NISM Series-XIII certified (SIF distribution).</p>
     <p>Tavishi Wealth Private Limited, APMI Registered PMS Distributor (APRN10970). Portfolio Management Services are provided by SEBI-registered portfolio managers; Tavishi Wealth distributes their services and does not manage portfolios. Alternative Investment Funds are placed privately, and nothing on this site is an offer of any AIF or PMS strategy. GIFT City (IFSC) products are offered on a distribution-only basis.</p>
     <p>Mutual fund investments are subject to market risks, read all scheme related documents carefully. SIF investments are subject to market risks and are meant for investors meeting the regulatory minimum. PMS and AIF investments are subject to market risks; read the disclosure document or private placement memorandum, and the agreement, carefully before investing. GIFT City funds invest in US dollars, so returns in rupees also depend on exchange rates. Past performance does not indicate future returns.</p>
-    <p>Tavishi Wealth acts as a distributor and may earn commission from product providers. It does not provide investment advice. The Readiness Check and calculators run in your browser; nothing is stored or sent unless you choose to message us. Figures and rules checked 11 December 2026.</p>
+    <p>Tavishi Wealth acts as a distributor and may earn commission from product providers. It does not provide investment advice. The Readiness Check, calculators and accredited investor check run in your browser; nothing is stored or sent unless you choose to message us. Figures and rules checked 11 December 2026.</p>
     <p class="fbot">© 2026 Tavishi Wealth Private Limited. CIN U66190CH2026PTC047262. GSTIN 04AANCT7485J1ZO. Fourth Floor, <span class="nw">SCO 54-55-56</span>, <span class="nw">Sector 17-A</span>, Chandigarh.</p>
   </div>
 </footer>
@@ -924,6 +957,39 @@ const lrsR=()=>{
 };
 rate.addEventListener('input',lrsR);
 
+/* Calculator 4: accredited investor check */
+const ai={inc:ctl('ai-inc',{max:1e8,step:1e5,pow:2,def:12e6}),nw:ctl('ai-nw',{max:1e9,step:1e5,pow:2.5,def:6e7}),fa:ctl('ai-fa',{max:1e9,step:1e5,pow:2.5,def:3e7}),ex:ctl('ai-ex',{max:1e9,step:1e5,pow:2.5,def:2e7})};
+const AIH={ind:'Financial assets are investments such as shares, bonds and mutual funds. Securities market holdings count shares and bonds in demat, mutual funds, NPS and overseas investments. Sole proprietorships use these tests too.',ent:'For a company, an LLP or a trust other than a family trust. An LLP also qualifies when every partner does, and a partnership firm qualifies only that way.',nri:'No figures are needed for people resident outside India.'};
+const aiR=()=>{
+  const w=document.querySelector('input[name="aiw"]:checked').value,inc=ai.inc.v,nw=ai.nw.v,fa=Math.min(ai.fa.v,nw),ex=ai.ex.v;
+  $('ai-c-inc').hidden=$('ai-c-fa').hidden=w!=='ind';$('ai-c-nw').hidden=$('ai-c-ex').hidden=w==='nri';
+  $('ai-hint').textContent=AIH[w];
+  const more=(v,t)=>words(Math.max(0,v))+' more '+t;
+  const T=w==='ind'?[
+    {n:'Income',ok:inc>=2e7,t:'Annual income of ₹2 crore or more.',p:inc/2e7,g:more(2e7-inc,'income a year')},
+    {n:'Net worth',ok:nw>=7.5e7&&fa>=3.75e7,t:'Net worth of ₹7.5 crore or more, with at least ₹3.75 crore in financial assets.',p:Math.min(nw/7.5e7,fa/3.75e7),g:more(Math.max(7.5e7-nw,3.75e7-fa),'in financial assets')},
+    {n:'Income and net worth',ok:inc>=1e7&&nw>=5e7&&fa>=2.5e7,t:'Income of ₹1 crore and net worth of ₹5 crore, with at least ₹2.5 crore in financial assets.',p:Math.min(inc/1e7,nw/5e7,fa/2.5e7),g:list([inc<1e7?more(1e7-inc,'income a year'):'',nw<5e7||fa<2.5e7?more(Math.max(5e7-nw,2.5e7-fa),'in financial assets'):''].filter(Boolean))},
+    {n:'Securities holdings',ok:ex>=5e7,t:'₹5 crore or more held in the securities market.',p:ex/5e7,g:more(5e7-ex,'in the securities market')}
+  ]:w==='ent'?[
+    {n:'Net worth',ok:nw>=5e8,t:'Net worth of ₹50 crore or more.',p:nw/5e8,g:more(5e8-nw,'net worth')},
+    {n:'Securities holdings',ok:ex>=2e8,t:'₹20 crore or more held in the securities market.',p:ex/2e8,g:more(2e8-ex,'in the securities market')}
+  ]:[];
+  const met=T.filter(x=>x.ok).map(x=>x.n.toLowerCase());
+  let big,sub,res;
+  if(w==='nri'){big='Eligible';sub='People resident outside India, as defined under FEMA, are treated as accredited investors without a certificate. This usually covers NRIs and OCIs who live abroad.';res='Eligible, as a resident outside India';tbText.ai='Treated as accredited'}
+  else if(met.length){big='Eligible';sub='On these figures you meet the '+list(met)+(met.length>1?' tests':' test')+'. The next step is getting it confirmed, and we can help.';res='Eligible on the '+list(met)+(met.length>1?' tests':' test');tbText.ai='Eligible'}
+  else{const c=T.reduce((a,b)=>b.p>a.p?b:a);big='Not yet';sub='The closest is the '+c.n.toLowerCase()+' test. You would need about '+c.g+'.';res='Not yet eligible';tbText.ai='Not yet eligible'}
+  $('ai-big').textContent=big;$('ai-sub').textContent=sub;
+  const ul=$('ai-list');ul.textContent='';ul.hidden=!T.length;
+  for(const x of T){
+    const li=document.createElement('li'),tag=document.createElement('span'),b=document.createElement('b'),sm=document.createElement('small');
+    tag.className='tag '+(x.ok?'ok':'no');tag.textContent=x.ok?'Met':'Not met';b.textContent=x.n;sm.textContent=x.t;li.append(tag,b,sm);ul.append(li);
+  }
+  $('ai-wa').href=WA+encodeURIComponent('Hi Tavishi, I used the accredited investor check on upgradedinvestor.in.\nResult: '+res+'\nI would like help with accreditation.');
+  syncTB();
+};
+document.querySelectorAll('input[name="aiw"]').forEach(r=>r.addEventListener('change',aiR));
+
 /* Tabs */
 const tabs=[...document.querySelectorAll('[role=tab]')];
 const sel=b=>{tabs.forEach(x=>{const on=x===b;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on});active=b.id.slice(2);syncTB()};
@@ -937,8 +1003,9 @@ document.querySelectorAll('[data-tab]').forEach(a=>a.addEventListener('click',()
 Object.values(tm).forEach(c=>c.on=timeR);
 Object.values(sf).forEach(c=>c.on=sifR);
 Object.values(lr).forEach(c=>c.on=lrsR);
+Object.values(ai).forEach(c=>c.on=aiR);
 check();syncRC();
-[...Object.values(tm),...Object.values(sf),...Object.values(lr)].forEach(c=>c.init());
+[...Object.values(tm),...Object.values(sf),...Object.values(lr),...Object.values(ai)].forEach(c=>c.init());
 }
 </script>
 </body>
