@@ -363,6 +363,27 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .gcta .btn{width:100%}
 @media(min-width:600px){.gcta .btn{width:auto}}
 .val.yrs input{width:3.2ch}
+.gcta{display:flex;flex-wrap:wrap;gap:10px}
+.gtool .out .btn.sec{border-color:rgba(63,10,19,.3);color:var(--wine);background:#fff}
+.gtool .out .btn.sec:hover{border-color:var(--wine)}
+.gsaved-msg{margin:8px 0 0;font-size:15px;line-height:1.45;color:var(--goldink);font-weight:600}
+.gsaved-msg:empty{display:none}
+.gsaved-msg a{color:var(--wine)}
+.saved{margin-top:clamp(32px,4vw,48px);padding-top:clamp(24px,3vw,32px);border-top:1px solid rgba(200,162,75,.35)}
+.saved-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:6px}
+.saved h2{font-size:clamp(26px,3vw,36px)}
+.saved .note{margin-bottom:16px}
+.linkbtn{background:none;border:0;padding:10px 0;min-height:44px;font:600 15px/1.2 var(--sans);color:var(--gold);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.saved-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media(min-width:900px){.saved-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.saved-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:14px 16px;border:1px solid rgba(200,162,75,.4);border-left:3px solid var(--gold);border-radius:2px;background:rgba(255,255,255,.04)}
+.saved-list b{font:500 19px/1.25 var(--display);color:var(--cr)}
+.saved-list small{grid-column:1;font-size:14px;line-height:1.4;color:var(--crm)}
+.saved-list .acts{grid-column:2;grid-row:1/3;display:flex;gap:6px}
+.saved-list .acts button{min-height:44px;padding:8px 14px;border-radius:2px;font:600 15px/1 var(--sans);cursor:pointer}
+.saved-list .open{background:var(--gold);color:var(--wine);border:1.5px solid var(--gold)}
+.saved-list .del{background:none;color:var(--cr);border:1.5px solid rgba(200,162,75,.5)}
+@media(max-width:479px){.saved-list li{grid-template-columns:minmax(0,1fr)}.saved-list .acts{grid-column:1;grid-row:auto;margin-top:8px}.saved-list .acts button{flex:1}}
 .mtools{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
 @media(min-width:720px){.mtools{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
 @media(min-width:1100px){.mtools{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -433,7 +454,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .foot .guides a{font-weight:600;color:var(--gold);text-decoration:none}
 .foot .guides a:hover{text-decoration:underline}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.upgradedinvestor.in/#site","url":"https://www.upgradedinvestor.in/","name":"The Upgraded Investor","inLanguage":"en-IN","publisher":{"@id":"https://www.tavishiwealth.com/#org"}},{"@type":"Organization","@id":"https://www.tavishiwealth.com/#org","name":"Tavishi Wealth Private Limited","alternateName":"Tavishi Wealth","url":"https://www.tavishiwealth.com","email":"info@tavishiwealth.com","telephone":"+91-90566-79357","address":{"@type":"PostalAddress","streetAddress":"Fourth Floor, SCO 54-55-56, Sector 17-A","addressLocality":"Chandigarh","addressCountry":"IN"},"founder":{"@type":"Person","name":"Aman Doomra"}},{"@type":"WebPage","@id":"https://www.upgradedinvestor.in/calculators/#page","url":"https://www.upgradedinvestor.in/calculators/","name":"SIP, lump sum and goal calculators | The Upgraded Investor","description":"Watch your money grow. Simple one-time, SIP, step-up SIP and goal calculators, with year-by-year growth. By Tavishi Wealth.","inLanguage":"en-IN","isPartOf":{"@id":"https://www.upgradedinvestor.in/#site"},"dateModified":"2026-12-12","breadcrumb":{"@id":"https://www.upgradedinvestor.in/calculators/#crumb"}},{"@type":"BreadcrumbList","@id":"https://www.upgradedinvestor.in/calculators/#crumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.upgradedinvestor.in/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://www.upgradedinvestor.in/calculators/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is compounding?","acceptedAnswer":{"@type":"Answer","text":"Compounding means your returns start earning returns of their own. Each year, growth is worked out on everything you hold, including past growth, so the longer money stays invested, the faster it can grow."}},{"@type":"Question","name":"What return should I assume?","acceptedAnswer":{"@type":"Answer","text":"There is no right number. Returns from market-linked investments change from year to year and can be negative. Try a few rates, including low ones, to see a range rather than a single answer."}},{"@type":"Question","name":"Why are these figures a little lower than some other calculators?","acceptedAnswer":{"@type":"Answer","text":"We compound monthly at the rate that adds up to your yearly return. Some calculators divide the yearly rate by 12 instead, which shows slightly higher figures. SIP instalments are counted at the start of each month."}},{"@type":"Question","name":"Is this investment advice?","acceptedAnswer":{"@type":"Answer","text":"No. These calculators are illustrations for investor education. Tavishi Wealth is a mutual fund distributor, not an investment adviser. Talk to us about products, and to a registered adviser for advice."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.upgradedinvestor.in/#site","url":"https://www.upgradedinvestor.in/","name":"The Upgraded Investor","inLanguage":"en-IN","publisher":{"@id":"https://www.tavishiwealth.com/#org"}},{"@type":"Organization","@id":"https://www.tavishiwealth.com/#org","name":"Tavishi Wealth Private Limited","alternateName":"Tavishi Wealth","url":"https://www.tavishiwealth.com","email":"info@tavishiwealth.com","telephone":"+91-90566-79357","address":{"@type":"PostalAddress","streetAddress":"Fourth Floor, SCO 54-55-56, Sector 17-A","addressLocality":"Chandigarh","addressCountry":"IN"},"founder":{"@type":"Person","name":"Aman Doomra"}},{"@type":"WebPage","@id":"https://www.upgradedinvestor.in/calculators/#page","url":"https://www.upgradedinvestor.in/calculators/","name":"SIP, lump sum and goal calculators | The Upgraded Investor","description":"Watch your money grow. Simple one-time, SIP, step-up SIP and goal calculators, with year-by-year growth. By Tavishi Wealth.","inLanguage":"en-IN","isPartOf":{"@id":"https://www.upgradedinvestor.in/#site"},"dateModified":"2026-12-12","breadcrumb":{"@id":"https://www.upgradedinvestor.in/calculators/#crumb"}},{"@type":"BreadcrumbList","@id":"https://www.upgradedinvestor.in/calculators/#crumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.upgradedinvestor.in/"},{"@type":"ListItem","position":2,"name":"Calculators","item":"https://www.upgradedinvestor.in/calculators/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is compounding?","acceptedAnswer":{"@type":"Answer","text":"Compounding means your returns start earning returns of their own. Each year, growth is worked out on everything you hold, including past growth, so the longer money stays invested, the faster it can grow."}},{"@type":"Question","name":"What return should I assume?","acceptedAnswer":{"@type":"Answer","text":"There is no right number. Returns from market-linked investments change from year to year and can be negative. Try a few rates, including low ones, to see a range rather than a single answer."}},{"@type":"Question","name":"Why are these figures a little lower than some other calculators?","acceptedAnswer":{"@type":"Answer","text":"We compound monthly at the rate that adds up to your yearly return. Some calculators divide the yearly rate by 12 instead, which shows slightly higher figures. SIP instalments are counted at the start of each month."}},{"@type":"Question","name":"Where are my saved calculations kept?","acceptedAnswer":{"@type":"Answer","text":"Only in the browser on the device you used. They are not sent to us or anyone else, so they will not appear on another phone or computer, and clearing your browser data removes them. You can delete one, or all of them, at any time."}},{"@type":"Question","name":"Is this investment advice?","acceptedAnswer":{"@type":"Answer","text":"No. These calculators are illustrations for investor education. Tavishi Wealth is a mutual fund distributor, not an investment adviser. Talk to us about products, and to a registered adviser for advice."}}]}]}</script>
 </head>
 <body>
 <header class="top">
@@ -482,7 +503,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
         <ul class="legend"><li><i class="lg-in"></i>Money you put in</li><li><i class="lg-gr"></i>Growth</li></ul>
         <dl class="kv" id="lump-kv"></dl>
         <details class="yby"><summary>See it year by year</summary><div class="ybyw"><table><thead><tr><th scope="col">Year</th><th scope="col">Money you put in</th><th scope="col">Value</th></tr></thead><tbody id="lump-tb"></tbody></table></div></details>
-        <div class="cta gcta"><a class="btn pri" id="lump-wa" href="#" target="_blank" rel="noopener">Talk to us about this plan</a></div>
+        <div class="cta gcta"><a class="btn pri" id="lump-wa" href="#" target="_blank" rel="noopener">Talk to us about this plan</a><button type="button" class="btn sec gsave" data-k="lump" hidden>Save this calculation</button></div>
+        <p class="gsaved-msg" id="lump-saved" role="status" aria-live="polite"></p>
         <p class="disc">An illustration on the figures you enter, not a forecast. Returns are not guaranteed and can be negative in some years. Tax, costs and exit loads are left out.</p>
       </div>
       <div class="ctls" data-io="lump:c">
@@ -502,7 +524,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
         <ul class="legend"><li><i class="lg-in"></i>Money you put in</li><li><i class="lg-gr"></i>Growth</li></ul>
         <dl class="kv" id="sip-kv"></dl>
         <details class="yby"><summary>See it year by year</summary><div class="ybyw"><table><thead><tr><th scope="col">Year</th><th scope="col">Money you put in</th><th scope="col">Value</th></tr></thead><tbody id="sip-tb"></tbody></table></div></details>
-        <div class="cta gcta"><a class="btn pri" id="sip-wa" href="#" target="_blank" rel="noopener">Talk to us about this plan</a></div>
+        <div class="cta gcta"><a class="btn pri" id="sip-wa" href="#" target="_blank" rel="noopener">Talk to us about this plan</a><button type="button" class="btn sec gsave" data-k="sip" hidden>Save this calculation</button></div>
+        <p class="gsaved-msg" id="sip-saved" role="status" aria-live="polite"></p>
         <p class="disc">An illustration on the figures you enter, not a forecast. Returns are not guaranteed and can be negative in some years. Tax, costs and exit loads are left out.</p>
       </div>
       <div class="ctls" data-io="sip:c">
@@ -522,7 +545,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
         <ul class="legend"><li><i class="lg-in"></i>Money you put in</li><li><i class="lg-gr"></i>Growth</li></ul>
         <dl class="kv" id="stepup-kv"></dl>
         <details class="yby"><summary>See it year by year</summary><div class="ybyw"><table><thead><tr><th scope="col">Year</th><th scope="col">Money you put in</th><th scope="col">Value</th></tr></thead><tbody id="stepup-tb"></tbody></table></div></details>
-        <div class="cta gcta"><a class="btn pri" id="stepup-wa" href="#" target="_blank" rel="noopener">Talk to us about this plan</a></div>
+        <div class="cta gcta"><a class="btn pri" id="stepup-wa" href="#" target="_blank" rel="noopener">Talk to us about this plan</a><button type="button" class="btn sec gsave" data-k="stepup" hidden>Save this calculation</button></div>
+        <p class="gsaved-msg" id="stepup-saved" role="status" aria-live="polite"></p>
         <p class="disc">An illustration on the figures you enter, not a forecast. Returns are not guaranteed and can be negative in some years. Tax, costs and exit loads are left out.</p>
       </div>
       <div class="ctls" data-io="stepup:c">
@@ -544,7 +568,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
         <dl class="kv" id="goal-kv"></dl>
         <p class="real" id="goal-real"></p>
         <details class="yby"><summary>See it year by year</summary><div class="ybyw"><table><thead><tr><th scope="col">Year</th><th scope="col">Money you put in</th><th scope="col">Value</th></tr></thead><tbody id="goal-tb"></tbody></table></div></details>
-        <div class="cta gcta"><a class="btn pri" id="goal-wa" href="#" target="_blank" rel="noopener">Talk to us about this plan</a></div>
+        <div class="cta gcta"><a class="btn pri" id="goal-wa" href="#" target="_blank" rel="noopener">Talk to us about this plan</a><button type="button" class="btn sec gsave" data-k="goal" hidden>Save this calculation</button></div>
+        <p class="gsaved-msg" id="goal-saved" role="status" aria-live="polite"></p>
         <p class="disc">An illustration on the figures you enter, not a forecast. Returns are not guaranteed and can be negative in some years. Tax, costs and exit loads are left out.</p>
       </div>
       <div class="ctls" data-io="goal:c">
@@ -554,6 +579,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
         <div class="ctl" data-c="goal-ret" data-max="20" data-step="0.5" data-pow="1" data-def="12" data-min="0" data-kind="pct"><div class="ctl-top"><label for="goal-ret">Assumed return a year</label><span class="val pct"><input id="goal-ret" inputmode="decimal" autocomplete="off"><i>%</i></span></div><input type="range" id="goal-ret-r" aria-label="Assumed return a year, slider"><div class="scale"><span>0%</span><span>20%</span></div></div>
         <p class="note">The return is only an example. Try lower rates too; market-linked investments do not grow in a straight line.</p>
       </div>
+    </div>
+
+    <div class="saved" id="saved" hidden>
+      <div class="saved-head"><h2>Your saved calculations</h2><button type="button" class="linkbtn" id="saved-clear">Clear all</button></div>
+      <p class="note">Kept only in this browser, on this device. We never see them, and clearing your browser data removes them.</p>
+      <ol class="saved-list" id="saved-list"></ol>
     </div>
   </div>
   <div class="mbar deep" id="gbar" hidden><span id="gbar-text"></span><a class="btn pri" id="gbar-go" href="#lump-out">See result</a></div>
@@ -604,6 +635,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
         <details><summary>What is compounding?</summary><p>Compounding means your returns start earning returns of their own. Each year, growth is worked out on everything you hold, including past growth, so the longer money stays invested, the faster it can grow.</p></details>
         <details><summary>What return should I assume?</summary><p>There is no right number. Returns from market-linked investments change from year to year and can be negative. Try a few rates, including low ones, to see a range rather than a single answer.</p></details>
         <details><summary>Why are these figures a little lower than some other calculators?</summary><p>We compound monthly at the rate that adds up to your yearly return. Some calculators divide the yearly rate by 12 instead, which shows slightly higher figures. SIP instalments are counted at the start of each month.</p></details>
+        <details><summary>Where are my saved calculations kept?</summary><p>Only in the browser on the device you used. They are not sent to us or anyone else, so they will not appear on another phone or computer, and clearing your browser data removes them. You can delete one, or all of them, at any time.</p></details>
         <details><summary>Is this investment advice?</summary><p>No. These calculators are illustrations for investor education. Tavishi Wealth is a mutual fund distributor, not an investment adviser. Talk to us about products, and to a registered adviser for advice.</p></details>
     </div>
   </div>
@@ -654,7 +686,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
     <p>Mutual fund and SIF distribution services are offered by Aman Doomra, Director, Tavishi Wealth Private Limited, AMFI Registered Mutual Fund Distributor (ARN-307536) and SIF Distributor (SIFD). ARN holder: Aman Doomra. Date of initial registration: 27 August 2024. Valid till: 26 August 2027. NISM Series-XIII: Common Derivatives Certification (for SIF distribution).</p>
     <p>Tavishi Wealth Private Limited, APMI Registered PMS Distributor (APRN10970). Portfolio Management Services are provided by SEBI-registered portfolio managers; Tavishi Wealth distributes their services and does not manage portfolios. Alternative Investment Funds are placed privately, and nothing on this site is an offer of any AIF or PMS strategy. GIFT City (IFSC) products are offered on a distribution-only basis.</p>
     <p>Mutual fund investments are subject to market risks, read all scheme related documents carefully. SIF investments are subject to market risks and are meant for investors meeting the regulatory minimum. PMS and AIF investments are subject to market risks; read the disclosure document or private placement memorandum, and the agreement, carefully before investing. GIFT City funds invest in US dollars, so returns in rupees also depend on exchange rates. Past performance does not indicate future returns.</p>
-    <p>Tavishi Wealth acts as a distributor and may earn commission from product providers. It does not provide investment advice. This page is for investor education only and does not recommend any product, strategy or fund. Any test on this site runs in your browser; nothing is stored or sent unless you choose to message us. Figures and rules checked 15 December 2026.</p>
+    <p>Tavishi Wealth acts as a distributor and may earn commission from product providers. It does not provide investment advice. This page is for investor education only and does not recommend any product, strategy or fund. The calculators run in your browser. Nothing is sent unless you choose to message us, and calculations you save stay in this browser on your device. Figures and rules checked 15 December 2026.</p>
     <p class="fbot">© 2026 Tavishi Wealth Private Limited. CIN U66190CH2026PTC047262. GSTIN 04AANCT7485J1ZO. Fourth Floor, <span class="nw">SCO 54-55-56</span>, <span class="nw">Sector 17-A</span>, Chandigarh.</p>
   </div>
 </footer>
@@ -783,6 +815,34 @@ for(const k in run){const f=()=>{run[k]();draw(k);syncBar()};Object.keys(C).filt
   new ResizeObserver(()=>draw(k)).observe($(k+'-fig'))}
 document.querySelectorAll('input[name=goal-name]').forEach(x=>x.addEventListener('change',()=>{run.goal();draw('goal');syncBar()}));
 const h=location.hash.slice(1);if(run[h])sel($('t-'+h));
+
+/* Saved calculations: kept in this browser only (localStorage), never sent anywhere */
+const KEY='ui-saved-calcs-v1',MAX=20;
+let store=null;try{const t='__t';localStorage.setItem(t,'1');localStorage.removeItem(t);store=localStorage}catch(e){}
+const load=()=>{try{const a=JSON.parse(store.getItem(KEY)||'[]');return Array.isArray(a)?a:[]}catch(e){return[]}};
+const keep=a=>{try{store.setItem(KEY,JSON.stringify(a.slice(0,MAX)));return true}catch(e){return false}};
+const NAMES={lump:'One-time',sip:'SIP',stepup:'Step-up SIP',goal:'Goal'};
+const when=ms=>new Date(ms).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+const list=()=>{const a=load(),ul=$('saved-list');ul.textContent='';$('saved').hidden=!a.length;
+  a.forEach((x,n)=>{const li=document.createElement('li'),b=document.createElement('b'),sm=document.createElement('small'),ac=document.createElement('span'),o=document.createElement('button'),d=document.createElement('button');
+    b.textContent=String(x.t||'').slice(0,120);sm.textContent=(NAMES[x.k]||'')+' · saved '+when(x.at);ac.className='acts';
+    o.type=d.type='button';o.className='open';o.textContent='Open';d.className='del';d.textContent='Delete';
+    o.setAttribute('aria-label','Open '+b.textContent);d.setAttribute('aria-label','Delete '+b.textContent);
+    o.addEventListener('click',()=>reopen(x));d.addEventListener('click',()=>{const a2=load();a2.splice(n,1);keep(a2);list()});
+    ac.append(o,d);li.append(b,sm,ac);ul.append(li)})};
+const reopen=x=>{if(!run[x.k])return;sel($('t-'+x.k));history.replaceState(null,'','#'+x.k);
+  if(x.k==='goal'&&x.g){const r=document.querySelector('input[name=goal-name][value="'+String(x.g).replace(/[^a-z]/g,'')+'"]');if(r)r.checked=true}
+  for(const id in (x.v||{})){const c=C[id];if(c&&id.startsWith(x.k+'-')&&isFinite(+x.v[id])){const f=c.on;c.on=null;c.v=+x.v[id];c.init();c.on=f}}
+  run[x.k]();draw(x.k);syncBar();$(x.k+'-out').scrollIntoView({behavior:'smooth',block:'start'})};
+if(store){
+  document.querySelectorAll('.gsave').forEach(btn=>{btn.hidden=false;btn.addEventListener('click',()=>{const k=btn.dataset.k,v={};
+    Object.keys(C).filter(id=>id.startsWith(k+'-')).forEach(id=>v[id]=C[id].v);
+    const gs=k==='goal'?document.querySelector('input[name=goal-name]:checked'):null;
+    const e={k,v,g:gs?gs.value:'',t:bar[k]||NAMES[k],at:Date.now()},m=$(k+'-saved');
+    if(keep([e,...load()])){m.textContent='Saved. You can reopen it below, on this device.';list()}else m.textContent='Could not save here. Your browser may be blocking storage.'})});
+  $('saved-clear').addEventListener('click',()=>{try{store.removeItem(KEY)}catch(e){}list()});
+  list();
+}
 }
 </script>
 </body>
