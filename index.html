@@ -373,6 +373,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
 .gpromo b::after{content:" \2192";color:var(--gold)}
 .gpromo span:last-child{display:block;font-size:16px;line-height:1.5;color:var(--crm)}
 .fbot{margin:22px 0 0;padding-top:20px;border-top:1px solid rgba(200,162,75,.18)}
+/* Balance and polish */
+h1,h2,h3,h4,.gpromo b{text-wrap:balance}
+p,li,dd,small,summary,.steps span{text-wrap:pretty}
+.glink .btn{text-align:center}
+.res li{grid-template-columns:104px minmax(0,1fr)}
+#time-fig text{paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+@media(max-width:599px){
+.cta .btn,.glink .btn{width:100%}
+.chips label{flex:1 1 auto}
+.chips span{width:100%;justify-content:center;text-align:center}
+.jump li{flex:1 1 auto}
+.jump a{width:100%;justify-content:center;text-align:center}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.upgradedinvestor.in/#site","url":"https://www.upgradedinvestor.in/","name":"The Upgraded Investor","inLanguage":"en-IN","publisher":{"@id":"https://www.tavishiwealth.com/#org"}},{"@type":"Organization","@id":"https://www.tavishiwealth.com/#org","name":"Tavishi Wealth Private Limited","alternateName":"Tavishi Wealth","url":"https://www.tavishiwealth.com","email":"info@tavishiwealth.com","telephone":"+91-90566-79357","address":{"@type":"PostalAddress","streetAddress":"Fourth Floor, SCO 54-55-56, Sector 17-A","addressLocality":"Chandigarh","addressCountry":"IN"},"founder":{"@type":"Person","name":"Aman Doomra"}},{"@type":"WebPage","@id":"https://www.upgradedinvestor.in/#page","url":"https://www.upgradedinvestor.in/","name":"SIF, PMS, AIF and GIFT City funds | The Upgraded Investor","description":"SIF, PMS, AIF and GIFT City funds explained in plain words, with a Readiness Check and calculators. Go beyond mutual funds with Tavishi Wealth.","inLanguage":"en-IN","isPartOf":{"@id":"https://www.upgradedinvestor.in/#site"},"dateModified":"2026-12-15"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a SIF?","acceptedAnswer":{"@type":"Answer","text":"A Specialized Investment Fund: a strategy run by a mutual fund house with more freedom than a regular fund, including limited short positions. The minimum is ₹10 lakh per PAN, across one fund house’s SIF strategies."}},{"@type":"Question","name":"Is a SIF safer than a mutual fund?","acceptedAnswer":{"@type":"Answer","text":"No. Its extra freedom brings risks of its own. Every strategy publishes a risk band, and we go through it with you before we look at returns."}},{"@type":"Question","name":"Do you charge for the Upgrade Call?","acceptedAnswer":{"@type":"Answer","text":"No. We are a distributor. We earn commission from the fund houses and portfolio managers whose products you invest in, and we tell you how before you invest."}},{"@type":"Question","name":"Do you give investment advice?","acceptedAnswer":{"@type":"Answer","text":"We are a distributor, not a SEBI-registered investment adviser. We explain products and check that they suit you as part of distribution. We do not charge for advice or prepare financial plans."}},{"@type":"Question","name":"Can NRIs invest with you?","acceptedAnswer":{"@type":"Answer","text":"Yes. NRIs and OCIs can invest in GIFT City funds in US dollars, and in many Indian products under each product’s rules. We check your case on the call."}},{"@type":"Question","name":"What is an accredited investor?","acceptedAnswer":{"@type":"Answer","text":"An investor who meets SEBI’s income, net worth or securities holdings tests, confirmed by a recognised accreditation agency or by the AIF, SIF or portfolio manager. People resident outside India are treated as accredited. Accredited investors are exempt from the SIF, PMS and AIF minimums. Try the accredited investor check to see where you stand."}}]}]}</script>
 </head>
@@ -498,7 +511,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
           <li>You can see every holding and every trade.</li>
           <li>Fees can be fixed, linked to performance, or both. We show them to you before you sign.</li>
         </ul>
-        <p class="glink"><a class="more" href="/pms/">PMS in depth: large, mid, small and multi cap</a></p>
+        <p class="glink"><a class="btn sec" href="/pms/">PMS in depth: large, mid, small and multi cap</a></p>
       </article>
       <article class="prod">
         <p class="fn">₹1 crore<small>minimum</small></p>
@@ -509,7 +522,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{o
           <li>Returns and timing depend on the manager and the market. Nothing is guaranteed.</li>
           <li>We go through the private placement memorandum with you before you commit.</li>
         </ul>
-        <p class="glink"><a class="more" href="/aif/">AIF in depth: Category I, II and III</a></p>
+        <p class="glink"><a class="btn sec" href="/aif/">AIF in depth: Category I, II and III</a></p>
       </article>
     </div>
   </div>
